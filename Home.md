@@ -2,7 +2,23 @@ Welcome to the course_os wiki!
 
 # Building CourseOS
 
-TBD
+## Building the toolchain
+`cd toolchain && ./build.sh`
+
+## Building u-boot
+`cd u-boot && make`
+
+## Building the kernel
+`cd kernel && make`
+
+# Running CourseOS
+
+`cd kernel`
+`make run`
+
+`VersatilePB # bootm 0x24DB0`
+
+(offset might change. Use `printf "bootm 0x%X\n" $(expr $(stat -c%s ../u-boot/u-boot-2010.03/u-boot.bin) + 65536)` to calculate.)
 
 # Some useful resources
 
