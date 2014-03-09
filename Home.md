@@ -13,8 +13,7 @@ Welcome to the course_os wiki!
 
 # Running CourseOS
 
-`cd kernel`
-`make run`
+`cd kernel && make run`
 
 `VersatilePB # bootm 0x24DB0`
 
