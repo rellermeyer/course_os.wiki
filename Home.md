@@ -27,3 +27,5 @@ ARMv6 architecture.
 [ARM Reference Manual](https://www.scss.tcd.ie/~waldroj/3d1/arm_arm.pdf)
 
 [ARM Procedure Call Standard](http://infocenter.arm.com/help/topic/com.arm.doc.ihi0042e/IHI0042E_aapcs.pdf)
+
+The board we simulate with qemu: [Versatile PB](http://infocenter.arm.com/help/topic/com.arm.doc.dui0225d/DUI0225D_versatile_application_baseboard_arm926ej_s_ug.pdf)
