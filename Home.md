@@ -21,6 +21,8 @@ Welcome to the course_os wiki!
 
 # Some useful resources
 
+[ARM instruction reference](http://infocenter.arm.com/help/topic/com.arm.doc.qrc0001l/QRC0001_UAL.pdf)
+
 CPU used in the RPi: [ARM1176 Processor](http://www.arm.com/products/processors/classic/arm11/arm1176.php)
 ARMv6 architecture. 
 
