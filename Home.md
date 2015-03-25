@@ -18,6 +18,9 @@ Welcome to the course_os wiki!
 ## Building the kernel
 `cd kernel && make`
 
+## Building hello
+`cd user/hello && make`
+
 # Running CourseOS
 
 `cd kernel && make run`
