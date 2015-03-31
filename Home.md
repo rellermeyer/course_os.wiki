@@ -20,6 +20,7 @@ Welcome to the course_os wiki!
 
 ## Building hello
 `cd user/libc && make`  
+
 `cd user/hello && make`
 
 # Running CourseOS
