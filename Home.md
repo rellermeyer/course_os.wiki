@@ -3,11 +3,11 @@ Welcome to the course_os wiki!
 # Building CourseOS
 
 ## Issues For Ubuntu Users
-`Might need to install the texinfo pacakge and/or glib`
 
-`texinfo: sudo apt-get install texinfo`
-
-`Link to glib:` [glib](http://www.linuxfromscratch.org/blfs/view/6.3/general/glib2.html)
+- Install `zlib` package. Run `sudo apt-get install zlib1g-dev`.
+- Install `libncurses5` package. Run `sudo apt-get install libncurses5-dev`.
+- Install `texinfo` package. Run `sudo apt-get install texinfo`.
+- Install `glib`. Information can be found [here](http://www.linuxfromscratch.org/blfs/view/6.3/general/glib2.html).
 
 ## Building the toolchain
 `cd toolchain && ./build.sh`
